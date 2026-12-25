@@ -8,7 +8,7 @@
 | macOS | 26.5.2 (25F84), Darwin 25.5.0 |
 | Firmware | 18000.121.3 |
 | Monitor | Dell S2721QS, UI at 3008 x 1692 @ 60 Hz |
-| Connection | Not yet recorded |
+| Connection | HDMI cable (Mac mini HDMI port to the Dell). No USB-C cable yet |
 
 ## The panic
 
@@ -38,15 +38,15 @@ This is an interpretation of the logs, not a confirmed diagnosis.
 - It happened as the display was turned off and the Mac went to sleep.
 - The backtrace lists Apple drivers only, including `AppleDisplayCrossbar`. `roots installed: 0`.
 - Compressor and swap were reported as OK.
-- A Mac mini has no built-in screen, so `lpdptx-phy0` is probably the path to the HDMI port (inference).
+- The monitor is connected over HDMI. A Mac mini has no built-in screen, so `lpdptx-phy0` is probably the path to that HDMI port (inference).
 - Likely a driver or firmware bug, possibly triggered by the monitor or cable. A hardware fault is not ruled out.
 
 First known occurrence. Only one panic report was found on the machine.
 
 ## If it happens again
 
-1. Record the connection type (HDMI, or USB-C to DisplayPort) and what the screen was doing.
+1. Record what the screen was doing at the time.
 2. Install pending macOS updates.
-3. On HDMI, try USB-C (Thunderbolt) to DisplayPort. Otherwise try another cable and remove any dock or adapter.
+3. Replace HDMI with a USB-C to DisplayPort cable, from a Thunderbolt port on the Mac to the Dell's DisplayPort input.
 4. As a stopgap, turn off automatic sleep in System Settings > Energy. Display-off may still trigger it.
 5. If it happens with nothing external connected, run Apple Diagnostics and contact Apple.
