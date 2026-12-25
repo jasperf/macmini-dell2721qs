@@ -1,0 +1,102 @@
+panic(cpu 0 caller 0xfffffe003f84a404): "AppleT8122DPTXPort(lpdptx-phy0)::deactivateTimeoutOccurred(0x1000003d8): deactivate() incomplete 10 seconds after displayRelease()! (check DCPEXT)\n" @AppleT8112DPTXPort.cpp:552
+Debugger message: panic
+Memory ID: 0x6
+OS release type: User
+OS version: 25F84
+Kernel version: Darwin Kernel Version 25.5.0: Tue Jun  9 22:28:34 PDT 2026; root:xnu-12377.121.10~1/RELEASE_ARM64_T6041
+Fileset Kernelcache UUID: 3A11DF5C24724023B2786EEA49B39500
+Kernel UUID: D64091E8-832A-3DD1-9AF7-BEC0AB6D0DB0
+Boot session UUID: [redacted]
+iBoot version: mBoot-18000.121.3
+iBoot Stage 2 version: mBoot-18000.121.3
+secure boot?: YES
+roots installed: 0
+Paniclog version: 15
+Debug Header address: 0xfffffe001d785000
+Debug Header entry count: 3
+TXM load address: 0xfffffe002d6e0000
+TXM UUID: F0C1A57F-CE44-3DF4-9E86-0CFF02D7C00D
+Debug Header kernelcache load address: 0xfffffe003d6e0000
+Debug Header kernelcache UUID: 3A11DF5C-2472-4023-B278-6EEA49B39500
+SPTM load address: 0xfffffe001d6e0000
+SPTM UUID: A94F9E99-C0F8-37FA-AEAF-105D5AB120DA
+KernelCache slide: 0x00000000366dc000
+KernelCache base:  0xfffffe003d6e0000
+Kernel slide:      0x00000000366e4000
+Kernel text base:  0xfffffe003d6e8000
+Kernel text exec slide: 0x000000003ae0c000
+Kernel text exec base:  0xfffffe0041e10000
+mach_absolute_time: 0xaa8a8d8afd
+Epoch Time:        sec       usec
+  Boot    : 0x6b2c709e 0x000489f9
+  Sleep   : 0x6b2cab77 0x00062fbd
+  Wake    : 0x6b2cac8c 0x00018d16
+  Calendar: 0x6b2ceac1 0x000f313b
+
+Zone info:
+  Zone map: 0xfffffe1008000000 - 0xfffffe3608000000
+  . VM    : 0xfffffe1008000000 - 0xfffffe15d4000000
+  . RO    : 0xfffffe15d4000000 - 0xfffffe186e000000
+  . GEN0  : 0xfffffe186e000000 - 0xfffffe1e3a000000
+  . GEN1  : 0xfffffe1e3a000000 - 0xfffffe2406000000
+  . GEN2  : 0xfffffe2406000000 - 0xfffffe29d2000000
+  . GEN3  : 0xfffffe29d2000000 - 0xfffffe2f9e000000
+  . DATA  : 0xfffffe2f9e000000 - 0xfffffe3608000000
+  Metadata: 0xfffffe3a20010000 - 0xfffffe3a29810000
+  Bitmaps : 0xfffffe3a29810000 - 0xfffffe3a2de00000
+  Extra   : 0 - 0
+
+CORE 0 [EACC0] recently retired instr at 0x0000000000000000
+CORE 1 [EACC0] recently retired instr at 0x0000000000000000
+CORE 2 [EACC0] recently retired instr at 0x0000000000000000
+CORE 3 [EACC0] recently retired instr at 0x0000000000000000
+CORE 4 [PACC1] is offline, skipping
+CORE 5 [PACC1] is offline, skipping
+CORE 6 [PACC1] is offline, skipping
+CORE 7 [PACC1] is offline, skipping
+CORE 8 [PACC2] is offline, skipping
+CORE 9 [PACC2] is offline, skipping
+CORE 10 [PACC2] is offline, skipping
+CORE 11 [PACC2] is offline, skipping
+TPIDRx_ELy = {1: 0xfffffe28cef00480  0: 0x0001000000000000  0ro: 0x0000000000000000 }
+CORE 0 is the one that panicked. Check the full backtrace for details.
+CORE 1: PC=0xfffffe0041febab4, LR=0xfffffe0041febab0, FP=0xfffffe65f742be40
+CORE 2: PC=0xfffffe0041febab4, LR=0xfffffe0041febab0, FP=0xfffffe65f7cfbe40
+CORE 3: PC=0xfffffe0041febab4, LR=0xfffffe0041febab0, FP=0xfffffe65f7a6be40
+CORE 4: PC=0x000000018fe2924c, LR=0x0000000100865730, FP=0x000000016f853ea0
+CORE 5: PC=0xfffffe0041febab4, LR=0xfffffe0041febab0, FP=0xfffffe9aaa113e40
+CORE 6: PC=0xfffffe0041ea55b8, LR=0xfffffe0041ea55b8, FP=0xfffffe65f716bee0
+CORE 7: PC=0xfffffe0041ea55b8, LR=0xfffffe0041ea55b8, FP=0xfffffe65f682bee0
+CORE 8: PC=0xfffffe0041fe11f8, LR=0xfffffe0041febaa8, FP=0xfffffe65f697be40
+CORE 9: PC=0xfffffe0041fe11f8, LR=0xfffffe0041febaa8, FP=0xfffffe64f5c9be40
+CORE 10: PC=0xfffffe0041ea55b8, LR=0xfffffe0041ea55b8, FP=0xfffffe65f6c0bee0
+CORE 11: PC=0xfffffe0041fe11f8, LR=0xfffffe0041febaa8, FP=0xfffffe9aaa173e40
+Compressor Info: 7% of compressed pages limit (OK) and 11% of segments limit (OK) with 0 swapfiles and OK swap space
+Panicked task 0xfffffe1e3c0c2b18: 0 pages, 654 threads: pid 0: kernel_task
+Panicked thread: 0xfffffe28cef00480, backtrace: 0xfffffe65f697b5f0, tid: 647855
+		  lr: 0xfffffe0041e661ac  fp: 0xfffffe65f697b690
+		  lr: 0xfffffe0041fe7d20  fp: 0xfffffe65f697b700
+		  lr: 0xfffffe0041fe5cb4  fp: 0xfffffe65f697b7c0
+		  lr: 0xfffffe0041e15e9c  fp: 0xfffffe65f697b7d0
+		  lr: 0xfffffe0041e664bc  fp: 0xfffffe65f697bcf0
+		  lr: 0xfffffe004275c354  fp: 0xfffffe65f697bd10
+		  lr: 0xfffffe003f84a404  fp: 0xfffffe65f697bd60
+		  lr: 0xfffffe003f820c4c  fp: 0xfffffe65f697bd80
+		  lr: 0xfffffe0042657680  fp: 0xfffffe65f697bdb0
+		  lr: 0xfffffe0042657510  fp: 0xfffffe65f697bde0
+		  lr: 0xfffffe0041ed0448  fp: 0xfffffe65f697be20
+		  lr: 0xfffffe0041ed1458  fp: 0xfffffe65f697bf20
+		  lr: 0xfffffe0041e16b6c  fp: 0x0000000000000000
+      Kernel Extensions in backtrace:
+         com.apple.driver.AppleDisplayCrossbar(1.0)[5A00089D-B7A4-3280-BE13-5D1118134A02]@0xfffffe003f817060->0xfffffe003f853e7b
+            dependency: com.apple.driver.AppleARMPlatform(1.0.2)[36EF4535-E95E-3689-AEA1-7C2E7ACFCF6A]@0xfffffe003f16f230->0xfffffe003f1c25f3
+            dependency: com.apple.driver.AppleTypeCPhy(1)[41F992C2-4504-3210-B34D-7DFD1A14FC3C]@0xfffffe0040482080->0xfffffe00404943af
+            dependency: com.apple.iokit.IOAVFamily(1.0.0)[D46A03E6-80D7-3A9F-A0C5-41404D1A8CCD]@0xfffffe0040c19330->0xfffffe0040c984bf
+            dependency: com.apple.iokit.IOAccessoryManager(1.0.0)[C2B44EF4-C281-3068-BBDF-6A0615C0D1A4]@0xfffffe0040c984c0->0xfffffe0040d7e9bf
+            dependency: com.apple.iokit.IODisplayPortFamily(1.0.0)[21AA8D3B-3EE1-3812-9D20-BB3B5A0B79DB]@0xfffffe0040e337d0->0xfffffe0040e8fe6f
+            dependency: com.apple.iokit.IOPortFamily(1.0)[A9B8CB32-9858-38D1-A8E1-4F5C9A023D5A]@0xfffffe00411af070->0xfffffe00411af0f3
+            dependency: com.apple.iokit.IOThunderboltFamily(9.3.3)[ED8A535B-69E6-33D7-B8A2-AE2A0E40B844]@0xfffffe00412e7b00->0xfffffe00414bf567
+
+
+last started kext at 955770521: com.apple.filesystems.autofs	3.0 (addr 0xfffffe003e3a8640, size 5927)
+loaded kexts: (skipped, see boot kernelcache)
